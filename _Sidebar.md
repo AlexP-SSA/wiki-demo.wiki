@@ -1,9 +1,9 @@
 # [[Home]]
 ## [[Team A]]
-### [[COI 1|Team A. COI 1]]
+### COI 1
 - **[[Sprint 1|Team A. COI 1. Sprint 1]]**
 - **[[Sprint 2|Team A. COI 1. Sprint 2]]**
-### [[COI 2|Team A. COI 2]]
+### COI 2
 - **[[Sprint 1|Team A. COI 2. Sprint 1]]**
 ## [[Team B]]
 ### Sprints
