@@ -14,3 +14,18 @@
 - **[[Code|Team B. Docs. Code]]**
   - **[[CS|Team B. Docs. Code. CS]]**
   - **[[JS|Team B. Docs. Code. JS]]**
+
+<details> 
+  <summary>
+
+## [[Spoilers...]]
+
+</summary>
+
+### Docs
+- **[[Hello|Team B. Docs. Hello]]**
+- **[[Code|Team B. Docs. Code]]**
+  - **[[CS|Team B. Docs. Code. CS]]**
+  - **[[JS|Team B. Docs. Code. JS]]**
+
+</details>
