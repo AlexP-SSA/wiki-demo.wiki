@@ -4,7 +4,7 @@
 - **[[Sprint 1|Team A. COI 1. Sprint 1]]**
 - **[[Sprint 2|Team A. COI 1. Sprint 2]]**
 ### COI 2
-- **[[Sprint 1|Team A. COI 2. Sprint 1]]**
+- **[[Sprint 3|Team A. COI 2. Sprint 3]]**
 ## [[Team B]]
 ### Sprints
 - **[[Sprint 1|Team B. Sprints. 1]]**
