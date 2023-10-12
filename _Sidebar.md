@@ -27,3 +27,29 @@
   - **[[don't they?]]**
 
 </details>
+
+<details> 
+  <summary>
+
+### Spoilers...
+
+</summary>
+
+#### .. they look 
+- **[[a bit ugly]]**
+  - **[[don't they?]]**
+
+</details>
+
+<details> 
+  <summary>
+
+### Spoilers...
+
+</summary>
+
+#### .. they look 
+- **[[a bit ugly]]**
+  - **[[don't they?]]**
+
+</details>
